@@ -30,6 +30,22 @@ zinit light Jungley8/agy-region-check
 
 Or source `agy-region-check.plugin.zsh`.
 
+## Use inside agy
+
+Install the plugin so agy can diagnose the error itself:
+
+```sh
+agy plugin install https://github.com/Jungley8/agy-region-check/tree/main/agy-plugin
+```
+
+Or from a clone:
+
+```sh
+agy plugin install ./agy-plugin
+```
+
+The plugin adds one rule and one skill. On a location error, agy runs `agycheck --deep`, reads `detected_location`, and tells you which region Google sees.
+
 ## Use
 
 ```sh
@@ -118,6 +134,14 @@ agycheck --deep
 `--deep` 会读取本机 agy 的 OAuth 凭证，调用与 agy 相同的 `aicode.googleapis.com` 接口。它不跑模型，不消耗 Gemini/Antigravity 额度。凭证只发给 Google。
 
 退出码：0 支持，1 不支持，2 未知或出错。
+
+也可以装成 agy 插件，让 agy 自己诊断：
+
+```sh
+agy plugin install https://github.com/Jungley8/agy-region-check/tree/main/agy-plugin
+```
+
+插件包含一条 rule 和一个 skill。遇到 location 报错时，agy 会运行 `agycheck --deep`，读取 `detected_location`，并说明 Google 看到的地区。
 
 ## License
 

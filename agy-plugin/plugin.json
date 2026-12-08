@@ -1,0 +1,25 @@
+{
+  "name": "agy-region-check",
+  "displayName": "agy-region-check",
+  "version": "0.1.0",
+  "description": "Diagnose the Antigravity location error and check whether the current proxy exit region is supported.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Jungley Yeh",
+    "url": "https://github.com/Jungley8"
+  },
+  "homepage": "https://github.com/Jungley8/agy-region-check",
+  "repository": "https://github.com/Jungley8/agy-region-check",
+  "license": "MIT",
+  "keywords": [
+    "antigravity",
+    "region",
+    "proxy",
+    "location",
+    "clash"
+  ],
+  "suggestedPrompts": [
+    "Check whether my current proxy exit works with Antigravity.",
+    "Diagnose the User location is not supported error."
+  ]
+}
